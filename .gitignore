@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+public/hero-sequence/1_png_zip
+public/hero-sequence/4_png_zip_temp
